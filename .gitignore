@@ -221,3 +221,24 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- PROPERTY IQ privacy protections ---
+# Third-party listing data and editable Power BI model
+*.db
+*.sqlite
+*.sqlite3
+*.pbix
+*.zip
+private_data/
+raw_data/
+cleaned_data/
+Bengaluru_Real_Estate_Final_298_Records.xlsx
+Bengaluru_Real_Estate_Preprocessed.xlsx
+Bengaluru_Rental_Market_Raw.xlsx
+Bengaluru_Rental_Market_Cleaned.xlsx
+Bengaluru_Metro_Stations_Raw.xlsx
+Bengaluru_Upcoming_Metro_Raw.xlsx
+# Credentials
+.env.*
+*.pem
+*.key
