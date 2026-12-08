@@ -6,6 +6,12 @@
 
 > **Scope:** Descriptive and exploratory analysis. This project does not predict future prices, estimate causal metro effects or provide individualized investment advice. Property prices are **listing asking prices**, not verified transactions.
 
+## AI companion app — Ask PropertyIQ
+
+**[🌐 Launch Ask PropertyIQ](https://ask-propertyiq-ai.streamlit.app/)** · [View AI application source code](https://github.com/Harshitha-R-20/ask-propertyiq-ai-analytics)
+
+Ask questions in plain English about the eight published locality-level aggregates. The companion Streamlit application uses Gemini text-to-SQL, read-only SQLite queries, explanatory summaries and interactive charts. The AI app is a separate demonstration using **public aggregate rows only**, not the original listing-level dataset. Gemini custom questions require the deployed app's API configuration and available model quota.
+
 ## Dashboard
 
 | Market overview | Rental market |
