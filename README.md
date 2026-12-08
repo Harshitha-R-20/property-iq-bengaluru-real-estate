@@ -12,6 +12,17 @@
 
 Ask questions in plain English about the eight published locality-level aggregates. The companion Streamlit application uses Gemini text-to-SQL, read-only SQLite queries, explanatory summaries and interactive charts. The AI app is a separate demonstration using **public aggregate rows only**, not the original listing-level dataset. Gemini custom questions require the deployed app's API configuration and available model quota.
 
+## Explore the complete PROPERTY IQ project
+
+This portfolio project has two connected parts:
+
+| Project | What it demonstrates | Open |
+|---|---|---|
+| **PROPERTY IQ — Market Analysis** | Python, SQL, Power BI, property-market analysis and estimated rental-yield insights | [Explore analysis](#dashboard) |
+| **Ask PropertyIQ — AI Analytics App** | Gemini natural-language-to-SQL, SQLite, Streamlit, interactive charts and explainable results | [Launch live AI app](https://ask-propertyiq-ai.streamlit.app/) · [AI source code](https://github.com/Harshitha-R-20/ask-propertyiq-ai-analytics) |
+
+**One project, two skill sets:** market research and business intelligence → an interactive AI analytics application built on approved, public locality-level aggregates.
+
 ## Dashboard
 
 | Market overview | Rental market |
